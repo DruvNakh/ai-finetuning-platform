@@ -1,0 +1,483 @@
+{
+  "adapter_name": "agriculture",
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "evaluated_utc": "2026-09-30T15:02:25+00:00",
+  "loss_examples": 24,
+  "generated_examples": 24,
+  "generation_settings": {
+    "do_sample": false,
+    "max_new_tokens": 120,
+    "repetition_penalty": 1.1
+  },
+  "base": {
+    "test_loss": 2.4464882916164776,
+    "perplexity": 11.54772319563027,
+    "mean_f1": 0.23885744542183582,
+    "label_counts": {
+      "Strong overlap": 0,
+      "Partial overlap": 19,
+      "Low overlap": 5
+    },
+    "stopped_naturally": 4,
+    "mean_answer_words": 93.66666666666667
+  },
+  "tuned": {
+    "test_loss": 2.0393567034412943,
+    "perplexity": 7.685663447410017,
+    "mean_f1": 0.31364464363594774,
+    "label_counts": {
+      "Strong overlap": 2,
+      "Partial overlap": 21,
+      "Low overlap": 1
+    },
+    "stopped_naturally": 24,
+    "mean_answer_words": 33.0
+  },
+  "loss_change_percent": -16.641468899333162,
+  "reference_mean_words": 31.416666666666668,
+  "consistency": {
+    "training_loss_before": 2.4464882916164776,
+    "reloaded_base_loss": 2.4464882916164776,
+    "training_loss_after": 2.0393567034412943,
+    "reloaded_tuned_loss": 2.0393567034412943,
+    "max_abs_difference": 0.0,
+    "tolerance": 0.01,
+    "matches_training_within_tolerance": true
+  },
+  "samples": [
+    {
+      "question": "What is green manure?",
+      "reference": "Green manure is a crop, often a legume such as sesbania or clover, that is grown and plowed into the soil while still green. It adds organic matter and, if it is a legume, nitrogen.",
+      "base": {
+        "text": "Green manure is a type of crop that is grown as an alternative to conventional farming practices, such as monoculture or intensive tillage. It is typically used in conjunction with other crops and can help improve soil health by adding organic matter and nutrients to the soil.\nSome common examples of green manure include clover, alfalfa, and vetch. These crops are often planted alongside traditional crops like corn or soybeans to provide additional nitrogen and other nutrients to the soil. They also help to suppress weeds and improve soil structure, which can lead to better plant growth and increased yields.\nWhile green man",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.34782608695652173,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Green manures are crops that grow in the soil between rows of annuals or legumes, such as clover and vetch. They fix nitrogen from the air and break up clumps, making them easier to work with. Green manures also suppress weeds.",
+        "new_tokens": 54,
+        "stopped_naturally": true,
+        "f1": 0.31578947368421056,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is a pheromone trap?",
+      "reference": "A pheromone trap uses a synthetic sex attractant to lure a specific pest, usually male moths, into a trap. It is mainly used to monitor when pests arrive and how many are present.",
+      "base": {
+        "text": "A pheomone trap is a device used to attract and capture insects, particularly moths, using the pheromones released by them. Pheromones are chemical signals that are produced by individuals of a species and are used for communication between members of the same or different species.\n\nWhen moths enter a pheomone trap, they release pheromones into the air. These pheromones can be detected by nearby moths who have been exposed to the pheromones in the past. The moths then follow the trail of pheromones left behind",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.25423728813559326,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "A pheromone trap is a device that releases a chemical signal to attract and capture insects, such as ladybugs or aphids. It can be used for monitoring pest populations or controlling them.",
+        "new_tokens": 41,
+        "stopped_naturally": true,
+        "f1": 0.3384615384615385,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "Why include a deep-rooted crop in a rotation?",
+      "reference": "Deep-rooted crops can draw water and nutrients from lower soil layers and help break up compacted soil. Shallow-rooted crops that follow benefit from the improved structure.",
+      "base": {
+        "text": "A deep-rooted crop is one that grows well in soil with a high organic content, such as compost or manure. These crops have deeper root systems and can help to improve the fertility of the soil by adding nutrients and breaking up compacted soil.\nIncluding a deep-rooted crop in a rotation helps to maintain healthy soil health and prevent erosion. It also provides an opportunity for farmers to use their land more efficiently, reducing the need for chemical fertilizers and pesticides.\nIn addition, deep-rooted crops can provide additional income opportunities through the sale of produce from the garden or the sale of products made",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.2518518518518518,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Deep-rooted crops like corn and soybeans can fix nitrogen from the soil, which helps them compete with weeds and reduce water loss. They also help hold moisture in the soil for longer periods, reducing the need to irrigate.",
+        "new_tokens": 47,
+        "stopped_naturally": true,
+        "f1": 0.3582089552238806,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What are sticky traps used for?",
+      "reference": "Yellow or blue sticky traps catch flying insects such as whiteflies, aphids, and thrips. They are used for monitoring pest levels and, in small areas, for reducing populations.",
+      "base": {
+        "text": "Sticky traps are devices that use chemicals or other substances to trap and immobilize insects, such as ants, bees, and wasps. They are commonly used in agriculture, pest control, and wildlife management.\n\nSome common uses of sticky traps include:\n\n1. Insect control: Sticky traps can be used to attract and capture specific insect species, such as aphids, mites, and caterpillars. The trapped insects are then removed from the environment using manual removal methods or by using specialized equipment.\n\n2. Pest control: Sticky traps can also be used to control pests on crops, gardens,",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.23140495867768596,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Sticky traps attract insects by trapping them and releasing pheromones that lure other insects away, so they can be collected later. They're often used to catch aphids or spider mites.",
+        "new_tokens": 41,
+        "stopped_naturally": true,
+        "f1": 0.3050847457627119,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is bacterial leaf blight in rice?",
+      "reference": "Bacterial leaf blight is caused by Xanthomonas oryzae and shows as yellow to white streaks that start at leaf tips and edges and dry out. It spreads through irrigation water and rain splash and is worse with heavy nitrogen use.",
+      "base": {
+        "text": "Bacterial leaf blight (BLB) is a disease that affects the leaves of rice plants, particularly during the growing season. It is caused by the bacterium Xanthomonas oryzae pv. oryzae, which is commonly known as the rice blast fungus.\n\nThe symptoms of BLB can vary depending on the severity and location of the infection. In general, the first signs of BLB may appear as yellowing or brown spots on the leaves, followed by wilting and death of the plant. The affected leaves may also become soft and mushy.\n\nIn severe cases",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.23076923076923078,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Bacterial leaf blight causes yellowing and wilting of the leaves, often with brown spots on the lower surface. It can be controlled by treating with fungicides or using resistant varieties.",
+        "new_tokens": 39,
+        "stopped_naturally": true,
+        "f1": 0.2,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is foliar feeding?",
+      "reference": "Foliar feeding is spraying dilute nutrient solutions directly on the leaves. It corrects micronutrient deficiencies quickly but does not replace soil fertilization for the main nutrients.",
+      "base": {
+        "text": "Foliar feeding refers to the practice of applying nutrients or other substances to plants through the leaves, stems, and roots of the plant. This can be done in various ways, such as spraying, dipping, or applying directly to the foliage.\n\nThe purpose of foliar feeding is to provide plants with essential nutrients that they may not receive from soil or water alone. These nutrients include macronutrients (such as nitrogen, phosphorus, and potassium) and micronutrients (such as iron, magnesium, and zinc).\n\nFoliar feeding can help improve plant growth, increase yield, and enhance",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.18803418803418806,
+        "label": "Low overlap"
+      },
+      "tuned": {
+        "text": "Foliar feeding is the application of nutrients to leaves, usually in the form of liquid fertilizer or granules. It can be used for disease control and nutrient uptake.",
+        "new_tokens": 35,
+        "stopped_naturally": true,
+        "f1": 0.3703703703703704,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is seed treatment and why is it used?",
+      "reference": "Seed treatment coats or soaks seeds with a fungicide, insecticide, or biological agent before sowing. It protects seedlings from seed-borne and soilborne diseases and early pests.",
+      "base": {
+        "text": "Seed treatment refers to the process of applying chemicals or other substances to seeds in order to enhance their growth, development, or yield. This can include things like adding nutrients, improving soil quality, or controlling pests and diseases.\n\nSeed treatment is often used as a way to increase crop yields by providing plants with the necessary resources they need to grow and thrive. By treating seeds with specific chemicals, farmers can help ensure that the plants receive the nutrients and support they need to produce high-quality crops.\n\nThere are many different types of seed treatments available, each designed to address specific needs for different crops. For example,",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.17777777777777776,
+        "label": "Low overlap"
+      },
+      "tuned": {
+        "text": "Seed treatment involves applying chemicals to the seeds or plant tissue before planting, which can help control diseases, pests, weeds, and improve crop yield. It's often used in organic farming to protect plants from herbicides.",
+        "new_tokens": 44,
+        "stopped_naturally": true,
+        "f1": 0.3174603174603175,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "How does crop rotation help control weeds?",
+      "reference": "Different crops are sown, harvested, and managed at different times, which prevents any one weed species from adapting to a fixed routine. Competitive crops in the rotation can also suppress weed growth.",
+      "base": {
+        "text": "Crop rotation is a farming practice that involves alternating the types of crops grown in a field to prevent the buildup of pests and diseases, as well as to promote soil health and reduce weed growth. Here's how it helps control weeds:\n\n1. Prevents pest and disease buildup: By rotating crops, you can avoid introducing new pests or diseases into your fields. This reduces the risk of infestations and allows plants to recover from previous infestations.\n\n2. Promotes soil health: Crop rotations also improve soil quality by breaking down organic matter and nutrients in the soil. This promotes healthy plant growth and",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.20740740740740743,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Crop rotation is the practice of planting different crops in the same field or garden for several years to prevent buildup of soil-borne diseases and pests that can be spread by rain, wind, or animals. It also helps break down organic matter and improves soil structure.",
+        "new_tokens": 53,
+        "stopped_naturally": true,
+        "f1": 0.22784810126582278,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is sodic soil?",
+      "reference": "Sodic soil has a high proportion of sodium on the clay particles, which makes the soil disperse, seal, and drain poorly. It is commonly treated with gypsum along with leaching.",
+      "base": {
+        "text": "Sodic soil is a type of soil that contains high levels of sodium and other salts, which can be harmful to plants. Sodic soils are often found in areas with heavy rainfall or flooding, where the water table rises rapidly and causes saltwater to enter the soil. This can lead to the depletion of nutrients in the soil and make it difficult for plants to grow properly. To improve sodic soil, farmers may need to use chemical fertilizers or amendments such as lime or sulfur to lower the pH level and remove excess salts from the soil.",
+        "new_tokens": 110,
+        "stopped_naturally": true,
+        "f1": 0.22047244094488186,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Sodic soils have high levels of sodium and chloride, which can cause problems for plants. They often form in areas with lots of rain or where the water table is low.",
+        "new_tokens": 36,
+        "stopped_naturally": true,
+        "f1": 0.29508196721311475,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is urea?",
+      "reference": "Urea is a nitrogen fertilizer containing about 46 percent nitrogen. It is cheap and widely used, but it can lose nitrogen as ammonia gas if left on the soil surface without incorporation or rain.",
+      "base": {
+        "text": "Urea is a nitrogen-containing organic compound that is used as a fertilizer and in the production of ammonia. It consists of two amino acids, arginine and lysine, which are combined to form a molecule called urea. Urea is commonly used in agriculture for its ability to provide nitrogen to plants, making it an important component of fertilizers. It can also be used in the production of ammonia, which is a key ingredient in many industrial processes.",
+        "new_tokens": 92,
+        "stopped_naturally": true,
+        "f1": 0.2882882882882883,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Urea is a nitrogen fertilizer that is used to increase crop yields and reduce the need for chemical fertilizers. It is made from ammonia, which is produced by bacteria in the soil.",
+        "new_tokens": 38,
+        "stopped_naturally": true,
+        "f1": 0.3636363636363636,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What records should a farmer keep for crop rotation?",
+      "reference": "Keep a field map with the crop, planting date, variety, fertilizer, and any pest or disease problems for each season. These records help plan the next crop and avoid repeating the same family too soon.",
+      "base": {
+        "text": "A farmer should keep the following records for crop rotation:\n\n  1. Crop names and varieties: The farmer should keep a record of all the crops that have been planted in the field, including their names and varieties.\n  2. Planting dates: The farmer should keep track of when each crop was planted, as well as any changes to planting schedules over time.\n  3. Harvest dates: The farmer should keep a record of when each crop was harvested, along with any notes or observations made during the harvest process.\n  4. Soil testing results: The farmer should keep records",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.2595419847328244,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "A record of the crops planted, their dates, and yields is essential to ensure that rotations are not missed or overdone. A good record also helps with soil testing and nutrient management.",
+        "new_tokens": 38,
+        "stopped_naturally": true,
+        "f1": 0.1791044776119403,
+        "label": "Low overlap"
+      }
+    },
+    {
+      "question": "What is bacterial wilt?",
+      "reference": "Bacterial wilt, caused by Ralstonia solanacearum, makes plants wilt suddenly while still green, and a cut stem placed in water releases a milky bacterial ooze. It affects tomato, potato, brinjal, and other crops and is hard to control once in the soil.",
+      "base": {
+        "text": "Bacterial wilt is a disease that affects the leaves and stems of plants, particularly in crops such as lettuce, spinach, and tomatoes. It is caused by a bacterium called Brevibacillus thuringiensis, which produces a toxin that damages the plant's tissues.\n\nThe symptoms of bacterial wilt can vary depending on the severity of the infection. In mild cases, the affected plants may show only minor wilting or stunted growth. In more severe cases, the infected plants may die entirely.\n\nBacterial wilt is not a common problem for most gardeners, but it can be a serious",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.26277372262773724,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Bacterial wilt is caused by the bacterium Xylella fastidiosa and spreads through infected plant roots, causing wilting of leaves and stems. It kills plants in cool weather and can be severe in hot dry conditions.",
+        "new_tokens": 46,
+        "stopped_naturally": true,
+        "f1": 0.33766233766233766,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is a disease-resistant variety?",
+      "reference": "A disease-resistant variety is a crop cultivar bred to tolerate or avoid infection by a specific pathogen. Using resistant varieties is one of the cheapest and most reliable ways to manage disease.",
+      "base": {
+        "text": "A disease-resistant variety refers to a plant or animal that has developed resistance to certain diseases, pests, or environmental stresses. This can be achieved through various methods such as genetic engineering, breeding, and natural selection.\n\nDisease-resistant varieties have the potential to reduce the impact of diseases on crops and livestock, which can lead to increased yields and better quality products. They also help farmers to maintain their crop or livestock populations without relying heavily on chemical pesticides or fertilizers.\n\nIn addition to reducing the impact of diseases, disease-resistant varieties can also improve the overall health and productivity of plants and animals by promoting healthy growth",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.22695035460992904,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "A disease-resistant variety has genes that protect it from the effects of pathogens, such as rust or powdery mildew. It usually grows better in cooler weather and doesn't need extra water or fertilizer.",
+        "new_tokens": 42,
+        "stopped_naturally": true,
+        "f1": 0.23529411764705885,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is irrigation scheduling?",
+      "reference": "Irrigation scheduling is deciding when and how much to irrigate based on crop water use, soil moisture, and weather. Good scheduling avoids both water stress and overwatering.",
+      "base": {
+        "text": "Irrigation scheduling refers to the process of planning and controlling the timing, amount, and type of water used for watering plants or other vegetation in order to optimize water use and reduce waste. This can be done using various techniques such as:\n\n1. Watering schedules: These are predetermined plans that outline when and how much water should be applied to specific areas of the garden or lawn.\n\n2. Automated irrigation systems: These systems use sensors and software to automatically adjust the amount of water delivered to each plant based on its needs.\n\n3. Manual irrigation: In some cases, manual irrigation may still be used",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.2137404580152672,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "It involves using weather data to determine when and how much water to apply, so that plants get the right amount of water at the right time. It helps reduce waste and saves money.",
+        "new_tokens": 38,
+        "stopped_naturally": true,
+        "f1": 0.29508196721311475,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is NPK?",
+      "reference": "NPK stands for nitrogen, phosphorus, and potassium, the three main nutrients plants need in large amounts. A fertilizer labeled 10-26-26 contains 10 percent N, 26 percent P2O5, and 26 percent K2O by weight.",
+      "base": {
+        "text": "NPK stands for Nitrogen, Phosphorus, and Potassium. It is an acronym that represents the three essential elements of soil fertility: nitrogen (N), phosphorus (P), and potassium (K). These elements are crucial for plant growth and development, as they help plants to absorb water, nutrients, and energy from the soil.\nNitrogen is essential for photosynthesis in plants, while phosphorus is important for cell division and growth. Potassium is involved in various metabolic processes in plants, including stress resistance and disease prevention.\nIn general, it's best to maintain a balanced ratio of",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.23809523809523805,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "NPK stands for nitrogen, phosphorus and potassium. It\u2019s the three main nutrients that plants need to grow well.",
+        "new_tokens": 25,
+        "stopped_naturally": true,
+        "f1": 0.4814814814814815,
+        "label": "Strong overlap"
+      }
+    },
+    {
+      "question": "What are the characteristics of clay soil?",
+      "reference": "Clay soil holds water and nutrients well but drains slowly, becomes sticky when wet, and hardens when dry. Adding organic matter and avoiding field work when the soil is wet improve it.",
+      "base": {
+        "text": "Clay soil is characterized by its high content of fine particles, which make it difficult to drain and compact easily. It also has a low water-holding capacity, making it prone to swelling and cracking when wet. Additionally, clay soil tends to be more susceptible to erosion than other types of soil due to its loose texture and lack of structure. Overall, clay soil can be challenging to work with and requires careful management to ensure proper drainage and stability.",
+        "new_tokens": 91,
+        "stopped_naturally": true,
+        "f1": 0.21428571428571425,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Clay soils have high water-holding capacity and low air space, so they drain well but retain moisture for long periods. They also hold nutrients poorly and can be difficult to aerate.",
+        "new_tokens": 39,
+        "stopped_naturally": true,
+        "f1": 0.21875,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "How do neem-based products work against pests?",
+      "reference": "Neem products contain compounds such as azadirachtin that deter feeding and disrupt insect growth and reproduction. They act slowly, are relatively safe for beneficial insects, and work best against young pests.",
+      "base": {
+        "text": "Neem-based products work by disrupting the life cycle of pests, including their eggs and larvae. Neem is a natural insecticide that contains active compounds called neem oil and neem bark extract. When applied to plants or surfaces, these compounds can kill or repel pests.\n\nHere's how neem-based products work against pests:\n\n1. Disrupting the egg-laying process: Neem oil and bark extract contain enzymes that break down the protective shell of eggs, making them vulnerable to predators like birds, insects, and small mammals.\n\n2. Killing larvae: The active compounds in neem",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.192,
+        "label": "Low overlap"
+      },
+      "tuned": {
+        "text": "Neem-based products contain active ingredients that target and kill insects, including aphids, mites, and whiteflies. They also control diseases like powdery mildew and rust.",
+        "new_tokens": 38,
+        "stopped_naturally": true,
+        "f1": 0.3214285714285714,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "How can saline soil be reclaimed?",
+      "reference": "Saline soil is reclaimed by improving drainage and leaching salts below the root zone with good-quality water. Organic matter and salt-tolerant crops help while the soil recovers.",
+      "base": {
+        "text": "Saline soil is a type of soil that has high levels of salt and other salts in it, which can make it difficult to grow plants. To reclaim saline soil, you can follow these steps:\n\n1. Drainage: The first step is to drain the saline soil from your garden or property. This will help to remove excess water and prevent the buildup of salt.\n\n2. Soil testing: It's important to test the salinity of your soil before starting any restoration efforts. You can use a soil test kit to determine the level of salt in your soil.\n\n3. Salting: Once you",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.1984732824427481,
+        "label": "Low overlap"
+      },
+      "tuned": {
+        "text": "Saline soils are often caused by poor drainage, high pH, or excess nutrients. Reclaiming them involves draining and adding lime to raise the pH, then applying organic matter.",
+        "new_tokens": 37,
+        "stopped_naturally": true,
+        "f1": 0.24561403508771928,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is soil organic carbon?",
+      "reference": "Soil organic carbon is the carbon stored in soil organic matter. Higher levels indicate better fertility, water retention, and structure.",
+      "base": {
+        "text": "Soil organic carbon (SOC) refers to the total amount of carbon stored in organic matter, including dead plant and animal material, that has been transformed by biological processes such as decomposition and photosynthesis. It is an important component of soil structure and fertility, as it provides nutrients for plants and helps to maintain soil health.\n\nSOC can be measured using various techniques, including soil sampling, laboratory analysis, and computer modeling. The amount of SOC in soil can vary depending on factors such as climate, vegetation type, and soil composition. High levels of SOC can lead to improved soil fertility and productivity, while low",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.24390243902439024,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Soil organic carbon is the carbon stored in plant residues, animal manure, and other organic matter that has been broken down by microorganisms. It's an important nutrient for plants because it helps them grow faster and more deeply.",
+        "new_tokens": 47,
+        "stopped_naturally": true,
+        "f1": 0.3728813559322034,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is over-fertilization and what are its risks?",
+      "reference": "Over-fertilization means applying more nutrients than the crop can use. It can burn roots, cause salt buildup, pollute water through runoff, and waste money.",
+      "base": {
+        "text": "Over-fertilization occurs when plants receive too much fertilizer, which can lead to several negative effects on the plant's growth and development. Some of the risks associated with over-fertilization include:\n\n1. Root rot: Over-fertilizing can cause root rot, which is a fungal infection that attacks the roots of plants.\n\n2. Leaf burn: Excessive fertilizer can also cause leaf burn, where leaves turn yellow or brown due to nutrient deficiency.\n\n3. Stunted growth: Over-fertilization can result in stunted growth, as the plant cannot absorb enough nutrients from the soil.\n\n4.",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.1694915254237288,
+        "label": "Low overlap"
+      },
+      "tuned": {
+        "text": "Over-fertilizing can lead to root burn, stunted growth, and poor yields. It also increases the risk of disease and pests. Use a balanced fertilizer that contains nitrogen, phosphorus, and potassium in the recommended amounts.",
+        "new_tokens": 47,
+        "stopped_naturally": true,
+        "f1": 0.23333333333333334,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is rust disease in wheat?",
+      "reference": "Wheat rust is a fungal disease that produces orange, yellow, brown, or black pustules on leaves and stems. It spreads by wind-borne spores and can cause major yield losses if not controlled with resistant varieties and fungicides.",
+      "base": {
+        "text": "Rust disease in wheat, also known as wheat rust or wheat blast, is caused by the fungus Ustilago maydis. It is one of the most serious diseases affecting wheat worldwide and can cause significant damage to crops.\n\nThe disease occurs when the fungus infects the wheat plant's leaves, stems, and roots, causing them to become distorted, yellowing, and eventually die. The fungus produces spores that can be spread through wind, rain, or other means, making it difficult to control.\n\nThere are several ways to manage rust disease in wheat:\n\n1. Early detection: Farmers should",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.27067669172932335,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Rust disease causes yellowing of leaves and stems, often with brown spots on the lower part of the leaf. It can be controlled by treating with copper or sulfur.",
+        "new_tokens": 35,
+        "stopped_naturally": true,
+        "f1": 0.3880597014925373,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is smut disease in cereals?",
+      "reference": "Smut is a fungal disease that replaces grains or ears with masses of black spores. Many smuts are seed-borne or soil-borne, so clean seed and seed treatment are the main controls.",
+      "base": {
+        "text": "Smut disease, also known as rust or white rot, is a fungal infection that can affect various crops, including cereals. It is caused by the fungus Ustilago maydis and can cause significant damage to crops if left untreated.\n\nCereals such as wheat, barley, oats, rye, and other grains are particularly susceptible to smut disease because they have thin, soft, and easily breakable kernels that are more vulnerable to fungal infections. The disease can also be spread through contaminated equipment, tools, and soil.\n\nSymptoms of smut disease in cereals include yellowing",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.22764227642276424,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Smut disease is caused by fungi that attack the grain and produce black, slimy spots on the surface. It can be controlled with fungicides or by drying the grain before storage.",
+        "new_tokens": 38,
+        "stopped_naturally": true,
+        "f1": 0.28125,
+        "label": "Partial overlap"
+      }
+    },
+    {
+      "question": "What is soil compaction?",
+      "reference": "Soil compaction happens when soil particles are pressed together, reducing pore space for air and water. It is usually caused by heavy machinery or tillage on wet soil and restricts root growth.",
+      "base": {
+        "text": "Soil compaction is the process of reducing the volume and density of soil particles, leading to a decrease in its overall structure and stability. It occurs when there is too much moisture or water content in the soil, causing it to become compacted and lose its natural ability to hold water and nutrients.\nThere are several factors that can contribute to soil compaction, including:\n\n  * Excessive rainfall or flooding\n  * Overgrazing by livestock or other animals\n  * Poor drainage in agricultural areas\n  * Construction activities such as digging trenches or building roads\n  * Improper use of fertil",
+        "new_tokens": 120,
+        "stopped_naturally": false,
+        "f1": 0.24193548387096772,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "Soil compaction occurs when the particles in the soil become too tightly packed, reducing air and water movement and slowing root growth. It can reduce crop yields by 10-25% depending on how severe it is.",
+        "new_tokens": 47,
+        "stopped_naturally": true,
+        "f1": 0.47058823529411764,
+        "label": "Strong overlap"
+      }
+    },
+    {
+      "question": "What is DAP fertilizer?",
+      "reference": "DAP, or diammonium phosphate, is a fertilizer with roughly 18 percent nitrogen and 46 percent phosphate (P2O5). It is commonly applied at sowing to supply phosphorus and starter nitrogen.",
+      "base": {
+        "text": "DAP stands for Diammonium Phosphate, which is a type of nitrogen fertilizer. It is commonly used in agriculture to provide plants with essential nutrients and help them grow stronger and healthier. DAP fertilizers contain a combination of ammonium (NH4+) and phosphate (PO43-), which helps the plant absorb these nutrients more efficiently.",
+        "new_tokens": 72,
+        "stopped_naturally": true,
+        "f1": 0.37500000000000006,
+        "label": "Partial overlap"
+      },
+      "tuned": {
+        "text": "DAP stands for Diammonium phosphate, which is a nitrogen-fixing fertilizer that can be applied as a granular or liquid spray. It improves soil structure and water-holding capacity, but it doesn\u2019t add phosphorus.",
+        "new_tokens": 48,
+        "stopped_naturally": true,
+        "f1": 0.375,
+        "label": "Partial overlap"
+      }
+    }
+  ],
+  "seconds": 278.6794735000003,
+  "methodology": "How each number is calculated\n- Test loss: average cross-entropy over the ANSWER tokens of the held-out test rows\n  (lower is better). Both models are measured on the same rows with the same code.\n  Perplexity is exp(loss). This is NOT accuracy.\n- Word-overlap F1: compares the words of a generated answer with the reference answer\n  (lowercase, punctuation ignored, repeated words counted). 1.0 = same words.\n  Labels: F1 >= 0.40 'Strong overlap', F1 >= 0.20 'Partial overlap',\n  otherwise 'Low overlap'. These thresholds are conventions, not validated cut-offs.\n- Limits of word overlap: a correct answer in different words can score low, and a wrong\n  answer that reuses words can score high. It also favors answers as short as the\n  references. It is not a measure of factual correctness: read the answers yourself.\n- Ended on its own: the model produced its stop token before the token limit."
+}

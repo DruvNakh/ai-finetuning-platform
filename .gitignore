@@ -1,0 +1,22 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded models (about 1 GB, re-downloaded automatically)
+models/
+
+# Generated data splits (recreated by "Prepare")
+data/train/
+data/test/
+
+# Scratch adapters and personal test files
+adapters/_*/
+data/dirty_test.csv
+
+# Secrets and editor/OS files
+.env
+*.token
+.vscode/
+.DS_Store
+Thumbs.db
